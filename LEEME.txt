@@ -1,0 +1,29 @@
+PROYECTO ACADÉMICO: ESTACIONAMIENTO EN JAVA
+
+Alcance: registra un lote de 1 a 50 autos o motos por consola. Tarifas ficticias: S/5 y S/3 por hora, respectivamente. Horas enteras de 1 a 24. No hay persistencia ni seguimiento en tiempo real. La regla de placas es simplificada y no representa una norma de tránsito. El programa supone que el usuario sigue proporcionando entradas por consola hasta completar el lote.
+
+NETBEANS
+1. Descomprime este archivo ZIP.
+2. Crea un proyecto Java Application (Java with Ant) llamado Estacionamiento.
+3. Crea el paquete estacionamiento en Source Packages.
+4. Copia los cinco archivos de src/estacionamiento al paquete.
+5. Ejecuta Aplicacion.java (Run File, Shift+F6) o configúralo como clase principal.
+6. Para ejecutar Pruebas.java, copia temporalmente el archivo de test/estacionamiento al mismo paquete y ejecútalo con Run File. No requiere JUnit.
+
+TERMINAL (desde la carpeta Estacionamiento)
+mkdir build
+javac -encoding UTF-8 -d build src/estacionamiento/*.java test/estacionamiento/*.java
+java -cp build estacionamiento.Aplicacion
+java -cp build estacionamiento.Pruebas
+
+DEMOSTRACIÓN: n=2; tipo=1; placa=ABC-123; horas=2; tipo=2; placa=MOT-456; horas=3. Total esperado: S/19. Para mostrar la recuperación, escribe zzz o 0 antes de n=2, y repite la primera placa antes de escribir la segunda.
+
+ARCHIVOS
+Cobrable.java: contrato de cálculo.
+Vehiculo.java: clase abstracta y estado común validado.
+Auto.java / Moto.java: subclases y tarifas.
+Aplicacion.java: secuencia principal, entradas, registro, total y reporte.
+Pruebas.java: siete comprobaciones independientes.
+EVIDENCIA/: resultados de ejecución de referencia en OpenJDK 21, con compilación compatible con Java 8.
+
+FUENTES: materiales del curso, ISO/IEC 25010:2023, ISO/IEC/IEEE 12207:2026, Google Java Style Guide y Oracle Secure Coding Guidelines. Se consultaron las fichas públicas; no se declara certificación.

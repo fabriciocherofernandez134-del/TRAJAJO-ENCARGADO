@@ -1,0 +1,7 @@
+OK: Auto, 2 horas = S/10
+OK: Moto, 3 horas = S/9
+OK: Limite 1 hora
+OK: Limite 24 horas
+OK: Total polimorfico = S/19
+OK: 0 horas rechazadas
+OK: placa invalida rechazada

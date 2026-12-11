@@ -1,0 +1,17 @@
+Cantidad de vehiculos (1-50): Entrada no valida. Ingrese un numero entero.
+Cantidad de vehiculos (1-50): Ingrese un valor entre 1 y 50.
+Cantidad de vehiculos (1-50): 
+Vehiculo 1
+Tipo (1: Auto, 2: Moto): Ingrese un valor entre 1 y 2.
+Tipo (1: Auto, 2: Moto): Placa: Horas (1-24): Ingrese un valor entre 1 y 24.
+Horas (1-24): 
+Vehiculo 2
+Tipo (1: Auto, 2: Moto): Placa: La placa ya fue registrada.
+Placa: Use de 3 a 10 letras, numeros o guiones.
+Placa: Horas (1-24): 
+REPORTE DE ESTACIONAMIENTO
+Placa        Tipo        Horas   Importe S/
+ABC-123      Auto            2           10
+MOT-456      Moto            3            9
+Vehiculos registrados: 2
+Recaudacion total: S/ 19
